@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AquaPulse</string>
+    <string name="home">Home</string>
+    <string name="map">Map</string>
+    <string name="report">Report</string>
+    <string name="profile">Profile</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="water_quality_monitor">Water Quality Monitor</string>
+    <string name="community_powered">Community-Powered Water Safety Tracking</string>
+    <string name="default_notification_channel_id">aquapulse_alerts</string>
+
+    <!-- Report Screen -->
+    <string name="location">Location</string>
+    <string name="water_source">Water Source</string>
+    <string name="issue_types">Issue Types</string>
+    <string name="severity">Severity</string>
+    <string name="description">Description</string>
+    <string name="add_photos">Add Photos</string>
+
+    <!-- Water Sources -->
+    <string name="tap_water">Tap Water</string>
+    <string name="well">Well</string>
+    <string name="public_fountain">Public Fountain</string>
+    <string name="river">River</string>
+    <string name="lake">Lake</string>
+    <string name="pond">Pond</string>
+
+    <!-- Issue Types -->
+    <string name="discoloration">Discoloration</string>
+    <string name="bad_smell">Bad Smell</string>
+    <string name="bad_taste">Bad Taste</string>
+    <string name="visible_pollution">Visible Pollution</string>
+    <string name="algae_growth">Algae Growth</string>
+
+    <!-- Severity Levels -->
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="critical">Critical</string>
+
+    <!-- Profile -->
+    <string name="points">Points</string>
+    <string name="reports_submitted">Reports Submitted</string>
+    <string name="badges">Badges</string>
+    <string name="your_impact">Your Impact</string>
+</resources>

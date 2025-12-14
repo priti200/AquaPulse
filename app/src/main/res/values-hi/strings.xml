@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hindi translations -->
+    <string name="app_name">AquaPulse</string>
+    <string name="home">होम</string>
+    <string name="map">मानचित्र</string>
+    <string name="report">रिपोर्ट</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="submit_report">रिपोर्ट जमा करें</string>
+    <string name="water_quality_monitor">जल गुणवत्ता मॉनिटर</string>
+    <string name="community_powered">समुदाय-संचालित जल सुरक्षा ट्रैकिंग</string>
+    <string name="default_notification_channel_id">aquapulse_alerts</string>
+    
+    <!-- Report Screen -->
+    <string name="location">स्थान</string>
+    <string name="water_source">जल स्रोत</string>
+    <string name="issue_types">समस्या के प्रकार</string>
+    <string name="severity">गंभीरता</string>
+    <string name="description">विवरण</string>
+    <string name="add_photos">फ़ोटो जोड़ें</string>
+    
+    <!-- Water Sources -->
+    <string name="tap_water">नल का पानी</string>
+    <string name="well">कुआं</string>
+    <string name="public_fountain">सार्वजनिक फव्वारा</string>
+    <string name="river">नदी</string>
+    <string name="lake">झील</string>
+    <string name="pond">तालाब</string>
+    
+    <!-- Issue Types -->
+    <string name="discoloration">रंग बदलना</string>
+    <string name="bad_smell">बुरी गंध</string>
+    <string name="bad_taste">खराब स्वाद</string>
+    <string name="visible_pollution">दृश्य प्रदूषण</string>
+    <string name="algae_growth">शैवाल वृद्धि</string>
+    
+    <!-- Severity Levels -->
+    <string name="low">कम</string>
+    <string name="medium">मध्यम</string>
+    <string name="high">उच्च</string>
+    <string name="critical">गंभीर</string>
+    
+    <!-- Profile -->
+    <string name="points">अंक</string>
+    <string name="reports_submitted">जमा की गई रिपोर्ट</string>
+    <string name="badges">बैज</string>
+    <string name="your_impact">आपका प्रभाव</string>
+</resources>
+

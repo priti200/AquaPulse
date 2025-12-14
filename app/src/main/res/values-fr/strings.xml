@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- French translations -->
+    <string name="app_name">AquaPulse</string>
+    <string name="home">Accueil</string>
+    <string name="map">Carte</string>
+    <string name="report">Signaler</string>
+    <string name="profile">Profil</string>
+    <string name="submit_report">Soumettre un Rapport</string>
+    <string name="water_quality_monitor">Moniteur de Qualité de l\'Eau</string>
+    <string name="community_powered">Suivi de la sécurité de l\'eau alimenté par la communauté</string>
+    <string name="default_notification_channel_id">aquapulse_alerts</string>
+    
+    <!-- Report Screen -->
+    <string name="location">Emplacement</string>
+    <string name="water_source">Source d\'Eau</string>
+    <string name="issue_types">Types de Problèmes</string>
+    <string name="severity">Gravité</string>
+    <string name="description">Description</string>
+    <string name="add_photos">Ajouter des Photos</string>
+    
+    <!-- Water Sources -->
+    <string name="tap_water">Eau du Robinet</string>
+    <string name="well">Puits</string>
+    <string name="public_fountain">Fontaine Publique</string>
+    <string name="river">Rivière</string>
+    <string name="lake">Lac</string>
+    <string name="pond">Étang</string>
+    
+    <!-- Issue Types -->
+    <string name="discoloration">Décoloration</string>
+    <string name="bad_smell">Mauvaise Odeur</string>
+    <string name="bad_taste">Mauvais Goût</string>
+    <string name="visible_pollution">Pollution Visible</string>
+    <string name="algae_growth">Croissance d\'Algues</string>
+    
+    <!-- Severity Levels -->
+    <string name="low">Faible</string>
+    <string name="medium">Moyen</string>
+    <string name="high">Élevé</string>
+    <string name="critical">Critique</string>
+    
+    <!-- Profile -->
+    <string name="points">Points</string>
+    <string name="reports_submitted">Rapports Soumis</string>
+    <string name="badges">Badges</string>
+    <string name="your_impact">Votre Impact</string>
+</resources>
+

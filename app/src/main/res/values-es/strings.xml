@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spanish translations -->
+    <string name="app_name">AquaPulse</string>
+    <string name="home">Inicio</string>
+    <string name="map">Mapa</string>
+    <string name="report">Reportar</string>
+    <string name="profile">Perfil</string>
+    <string name="submit_report">Enviar Reporte</string>
+    <string name="water_quality_monitor">Monitor de Calidad del Agua</string>
+    <string name="community_powered">Seguimiento de seguridad del agua impulsado por la comunidad</string>
+    <string name="default_notification_channel_id">aquapulse_alerts</string>
+    
+    <!-- Report Screen -->
+    <string name="location">Ubicación</string>
+    <string name="water_source">Fuente de Agua</string>
+    <string name="issue_types">Tipos de Problemas</string>
+    <string name="severity">Gravedad</string>
+    <string name="description">Descripción</string>
+    <string name="add_photos">Agregar Fotos</string>
+    
+    <!-- Water Sources -->
+    <string name="tap_water">Agua del Grifo</string>
+    <string name="well">Pozo</string>
+    <string name="public_fountain">Fuente Pública</string>
+    <string name="river">Río</string>
+    <string name="lake">Lago</string>
+    <string name="pond">Estanque</string>
+    
+    <!-- Issue Types -->
+    <string name="discoloration">Decoloración</string>
+    <string name="bad_smell">Mal Olor</string>
+    <string name="bad_taste">Mal Sabor</string>
+    <string name="visible_pollution">Contaminación Visible</string>
+    <string name="algae_growth">Crecimiento de Algas</string>
+    
+    <!-- Severity Levels -->
+    <string name="low">Bajo</string>
+    <string name="medium">Medio</string>
+    <string name="high">Alto</string>
+    <string name="critical">Crítico</string>
+    
+    <!-- Profile -->
+    <string name="points">Puntos</string>
+    <string name="reports_submitted">Reportes Enviados</string>
+    <string name="badges">Insignias</string>
+    <string name="your_impact">Tu Impacto</string>
+</resources>
+

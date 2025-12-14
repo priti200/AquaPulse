@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Icon -->
+    <color name="ic_launcher_background">#E3F2FD</color>
+
+    <!-- Primary Colors - Water Blue Theme -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_blue_dark">#1976D2</color>
+    <color name="primary_blue_light">#BBDEFB</color>
+    <color name="primary_blue_extra_light">#E3F2FD</color>
+
+    <!-- Secondary Colors - Aqua/Teal -->
+    <color name="secondary_teal">#00BCD4</color>
+    <color name="secondary_teal_dark">#0097A7</color>
+    <color name="secondary_teal_light">#B2EBF2</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_orange">#FF9800</color>
+
+    <!-- Severity Colors -->
+    <color name="severity_low">#4CAF50</color>
+    <color name="severity_low_bg">#E8F5E9</color>
+    <color name="severity_medium">#FFC107</color>
+    <color name="severity_medium_bg">#FFF8E1</color>
+    <color name="severity_high">#FF9800</color>
+    <color name="severity_high_bg">#FFF3E0</color>
+    <color name="severity_critical">#F44336</color>
+    <color name="severity_critical_bg">#FFEBEE</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_50">#FAFAFA</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_800">#424242</color>
+    <color name="gray_900">#212121</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#2196F3</color>
+    <color name="gradient_end">#00BCD4</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+</resources>
